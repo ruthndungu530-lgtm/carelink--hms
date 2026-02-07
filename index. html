@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Carelink Hospital Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f9ff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #0b5ed7;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        main {
+            padding: 40px;
+            text-align: center;
+        }
+        .btn {
+            background: #0b5ed7;
+            color: white;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .btn:hover {
+            background: #084298;
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Carelink Hospital Management System</h1>
+    <p>Efficient • Secure • Reliable Healthcare Management</p>
+</header>
+
+<main>
+    <h2>Welcome</h2>
+    <p>
+        Carelink Hospital Management System is designed to improve hospital operations,
+        patient management, and service delivery.
+    </p>
+
+    <a href="login.html" class="btn">
+        Access Carelink Hospital Management System
+    </a>
+</main>
+
+<footer>
+    <p>&copy; 2026 Carelink HMS. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
